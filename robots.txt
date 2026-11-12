@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://pablocosta.dev/sitemap.xml
+Sitemap: https://www.pablocosta.dev/sitemap.xml
