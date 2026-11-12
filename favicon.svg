@@ -1,5 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="PC">
-  <rect width="64" height="64" rx="14" fill="#0A0B0D"/>
-  <rect x="10" y="10" width="44" height="44" rx="8" fill="none" stroke="#4ADE80" stroke-width="3"/>
-  <text x="32" y="38" text-anchor="middle" font-family="JetBrains Mono, Menlo, Consolas, monospace" font-size="19" font-weight="600" fill="#4ADE80">pc</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-labelledby="title desc">
+  <title id="title">pablocosta.dev favicon</title>
+  <desc id="desc">Minimal Swiss-editorial favicon with black PC monogram and red slash on an off-white background.</desc>
+
+  <rect width="64" height="64" rx="12" fill="#F5F4F1"/>
+
+  <text x="10" y="41"
+        font-family="Inter, Instrument Sans, Arial, Helvetica, sans-serif"
+        font-size="24"
+        font-weight="800"
+        letter-spacing="-1.5"
+        fill="#0A0A0A">PC</text>
+
+  <path d="M41 18 L35 46" stroke="#E0241B" stroke-width="4.2" stroke-linecap="square"/>
 </svg>

@@ -14,4 +14,18 @@
 
 # Local env
 .env
-.env.local
+.env.*
+!.env.example
+!.env.*.example
+
+# Local tool and deployment settings
+.claude/
+.codex/
+.vercel/
+
+# Local browser verification artifacts
+playwright-report/
+test-results/
+
+# Local migration notes
+/MIGRACAO-V2.md
